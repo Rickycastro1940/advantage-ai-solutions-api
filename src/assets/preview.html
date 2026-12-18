@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask Advantage Preview</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/preview.css">
+  <script src="/assets/preview.js" defer></script>
+</head>
+<body>
+  <main class="wrap preview">
+    <h1>Ask Advantage</h1>
+    <p>Private preview. Use synthetic contact details and keep personal information out of chat questions.</p>
+    <label for="access">Preview access token</label>
+    <input id="access" type="password" autocomplete="off">
+    <section class="assistant-section">
+      <div class="chat-panel">
+        <form id="question">
+          <label for="message">What would you like to know?</label>
+          <textarea id="message" minlength="3" maxlength="1000" required></textarea>
+          <button class="button primary">Ask</button>
+          <p id="answer" role="status"></p>
+          <ul id="sources" class="source-links"></ul>
+        </form>
+      </div>
+      <div class="chat-panel">
+        <form id="intake">
+          <label for="email">Email</label>
+          <input id="email" type="email" maxlength="254" required autocomplete="off">
+          <label for="need">What do you need help with?</label>
+          <select id="need" required>
+            <option value="">Select a service</option>
+            <option value="consulting">Consulting</option><option value="automation">Automation</option>
+            <option value="training">Training</option><option value="implementation">Implementation</option>
+            <option value="app-development">App development</option><option value="financing">Financing</option>
+            <option value="other">Other</option>
+          </select>
+          <label for="timeline">When would you like to start?</label>
+          <select id="timeline" required>
+            <option value="">Select a timeline</option>
+            <option value="within-90-days">Within 90 days</option>
+            <option value="later">Later</option><option value="exploring">Exploring</option>
+          </select>
+          <label><input id="consent" type="checkbox"> I agree to share my email with Advantage AI Solutions for follow-up about this inquiry.</label>
+          <button class="button primary">Check consultation options</button>
+          <p id="outcome" role="status"></p>
+          <a id="booking" class="text-link" referrerpolicy="no-referrer" hidden>Choose a time on Calendly →</a>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

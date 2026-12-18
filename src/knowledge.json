@@ -1,0 +1,56 @@
+{
+  "business": "Advantage AI Solutions",
+  "reviewed_on": "2026-11-07",
+  "source_note": "Curated from Advantage AI Solutions' published website source. This is the review date, not a claimed publication date.",
+  "topics": [
+    {
+      "id": "overview",
+      "title": "What Advantage builds",
+      "keywords": ["services", "service", "offer", "company", "overview", "specialize", "automation", "automate", "business", "help", "capabilities"],
+      "answer": "Advantage AI Solutions builds production-ready AI automation for operational workflows: document extraction, workflow pipelines, systems integration and custom forecasting. Work connects to existing business tools, including accounting, CRM and ERP software.",
+      "url": "https://advantageaisolutions.pro/services"
+    },
+    {
+      "id": "documents",
+      "title": "Automated document parsing",
+      "keywords": ["document", "documents", "invoice", "invoices", "pdf", "pdfs", "extraction", "extract", "parsing", "parse", "purchase", "orders", "contracts", "forms", "validation"],
+      "answer": "Advantage's document parsing service extracts information from invoices, purchase orders, contracts and forms into existing databases. Field-level validation rules and human review for exceptions are part of the published service scope. Exact document types and acceptance criteria are agreed during evaluation.",
+      "url": "https://advantageaisolutions.pro/services#document-parsing"
+    },
+    {
+      "id": "pipelines",
+      "title": "Pipeline orchestration and integration",
+      "keywords": ["pipeline", "pipelines", "orchestration", "integration", "integrate", "integrations", "connect", "connecting", "crm", "erp", "accounting", "sync", "synchronize", "retry", "retries", "alerts", "scheduled", "jobs"],
+      "answer": "Advantage connects CRM, accounting and ERP workflows through event-driven or scheduled pipelines. Published capabilities include record synchronization, retry logic, audit logs and Slack or email alerts. Compatibility with your specific software needs an engineering review.",
+      "url": "https://advantageaisolutions.pro/services#pipeline-orchestration"
+    },
+    {
+      "id": "forecasting",
+      "title": "Custom forecasting models",
+      "keywords": ["forecast", "forecasting", "predict", "prediction", "inventory", "resource", "resources", "historical", "analytics", "dashboard", "dashboards", "model", "models"],
+      "answer": "Advantage builds custom forecasting models using historical operational data to support inventory and resource planning. The service includes readable dashboards and models that can be retrained as data grows. Forecast accuracy and business outcomes are not guaranteed by this information service.",
+      "url": "https://advantageaisolutions.pro/services"
+    },
+    {
+      "id": "governance",
+      "title": "Data governance and client ownership",
+      "keywords": ["privacy", "private", "security", "secure", "governance", "credentials", "nda", "ownership", "own", "source", "code", "runbooks", "documentation", "data", "access"],
+      "answer": "Advantage's published approach keeps client data in the client's cloud environment wherever possible, uses scoped credentials the client can revoke, and provides source code, documentation and runbooks. A mutual NDA is signed before reviewing proprietary processes or architecture. Specific security and compliance requirements must be agreed directly with the team.",
+      "url": "https://advantageaisolutions.pro/services"
+    },
+    {
+      "id": "engagement",
+      "title": "Scope and pricing",
+      "keywords": ["price", "pricing", "cost", "costs", "budget", "quote", "fee", "fees", "expensive", "milestone", "milestones", "engagement", "scope", "timeline", "timelines", "duration", "weeks", "guarantee", "guarantees"],
+      "answer": "Advantage describes fixed-price, milestone-based engagements with agreed deliverables. No public price list or standard project duration is provided in the curated service information. Request a Systems Evaluation for a scope, timeline and quote specific to your workflow; this assistant cannot quote or guarantee results.",
+      "url": "https://advantageaisolutions.pro/services"
+    },
+    {
+      "id": "contact",
+      "title": "Contact and Systems Evaluation",
+      "keywords": ["contact", "email", "phone", "call", "book", "booking", "appointment", "calendar", "evaluation", "consultation", "schedule", "scheduling", "ricardo", "founder", "location", "located", "florida", "miramar", "remote"],
+      "answer": "Request a Systems Evaluation at https://advantageaisolutions.pro/contact. Advantage is based in Miramar, Florida and serves South Florida and remote clients across the US. Public contact: info@advantageaisolutions.pro or +1 (954) 931-3745. The website states a response within one business day. Submitting a request is not a confirmed calendar appointment.",
+      "url": "https://advantageaisolutions.pro/contact"
+    }
+  ]
+}

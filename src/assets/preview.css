@@ -1,0 +1,14 @@
+.preview { padding: 2rem 0; }
+.preview .assistant-section { margin-top: 2rem; gap: 1.5rem; }
+.preview input:not([type=checkbox]), .preview select {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+  margin-bottom: 1rem;
+  padding: .55rem;
+  border: 1px solid var(--line);
+  border-radius: .4rem;
+  font: inherit;
+}
+.preview textarea { margin-bottom: .75rem; }
+.preview [role=status] { white-space: pre-line; overflow-wrap: anywhere; }
